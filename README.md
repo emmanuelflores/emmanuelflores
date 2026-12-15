@@ -1,16 +1,13 @@
-## Hi there 👋
+# Emmanuel Flores Elias
 
-<!--
-**emmanuelflores/emmanuelflores** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Commercial Strategy · Data & Analytics · Applied AI**
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My background combines commercial strategy, data and analytics, consulting, and technology, with experience across market and global leadership roles.
+
+I am particularly interested in the practical application of AI to commercial intelligence, customer strategy, content operations and business decision-making.
+
+I use this space to explore, prototype and share reusable tools, frameworks and AI-enabled workflows.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/emmanuel-flores-elias)
