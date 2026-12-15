@@ -1,13 +1,13 @@
 # Emmanuel Flores Elias
 
-**Commercial Strategy · Data & Analytics · Applied AI**
-
 ## About me
 
-My background combines commercial strategy, data and analytics, consulting, and technology, with experience across market and global leadership roles.
+My background combines commercial leadership, consulting and technology.
 
-I am particularly interested in the practical application of AI to commercial intelligence, customer strategy, content operations and business decision-making.
+I have worked on both sides of the business, first advising companies and building consulting practices at JWT and Dentsu, and later leading commercial and analytical functions in Japan and globally.
 
-I use this space to explore, prototype and share reusable tools, frameworks and AI-enabled workflows.
+I started my career in technology and entrepreneurship. I see AI changing how companies operate, make decisions and grow.
+
+I use GitHub to explore and test these opportunities, developing practical prototypes and reusable tools using public or synthetic data.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/emmanuel-flores-elias)
